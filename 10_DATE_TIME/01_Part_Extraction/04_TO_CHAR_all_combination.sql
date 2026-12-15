@@ -1,0 +1,21 @@
+SELECT
+    creationtime,
+    TO_CHAR(creationtime, 'YYYY')         AS year_full,
+    TO_CHAR(creationtime, 'YY')           AS year_short,
+    TO_CHAR(creationtime, 'Q')            AS quarter,
+    TO_CHAR(creationtime, 'MM')           AS month_num,
+    TO_CHAR(creationtime, 'FMMM')         AS month_num_no_zero,
+    TO_CHAR(creationtime, 'FMMonth')      AS month_name,
+    TO_CHAR(creationtime, 'Mon')          AS month_short,
+    TO_CHAR(creationtime, 'DD')           AS day_num,
+    TO_CHAR(creationtime, 'FMDD')         AS day_num_no_zero,
+    TO_CHAR(creationtime, 'FMDDth')       AS day_with_suffix,
+    TO_CHAR(creationtime, 'FMDay')        AS weekday_name,
+    TO_CHAR(creationtime, 'Dy')           AS weekday_short,
+    TO_CHAR(creationtime, 'IW')           AS iso_week,
+    TO_CHAR(creationtime, 'HH24')         AS hour_24,
+    TO_CHAR(creationtime, 'HH12 AM')      AS hour_12,
+    TO_CHAR(creationtime, 'MI')           AS minute,
+    TO_CHAR(creationtime, 'SS')           AS second,
+    TO_CHAR(creationtime, 'YYYY-MM-DD HH24:MI:SS') AS full_format
+FROM sales.orders;

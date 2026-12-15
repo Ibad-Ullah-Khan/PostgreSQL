@@ -1,0 +1,5 @@
+-- MIN
+
+SELECT 
+	MIN(price) AS min_price
+FROM Car;

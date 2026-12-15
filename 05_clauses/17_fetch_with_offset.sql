@@ -1,0 +1,7 @@
+-- Fetch with offset
+
+SELECT *
+FROM person
+ORDER BY id
+OFFSET 5 ROWS
+FETCH NEXT 3 ROWS ONLY;
